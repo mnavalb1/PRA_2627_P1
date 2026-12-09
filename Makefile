@@ -6,3 +6,7 @@ clean:
 	rm -rf *.o *.gch *.pch bin
 
 .PHONY: clean
+
+bin/testNode: testNode.cpp Node.h
+	mkdir -p bin
+	g++ -o bin/testNode testNode.cpp
